@@ -219,7 +219,6 @@ Current contents:
 - `explorations/Web-Research-Agents-for-Content-Augmentation.md` — survey of agentic web-research tools we might integrate. → [[context-v/explorations/Web-Research-Agents-for-Content-Augmentation.md]]
 - `explorations/Exploring-GitHub-Actions-for-Package-Publishing.md` — automation options for publishing `@lossless-group/*` packages. → [[context-v/explorations/Exploring-GitHub-Actions-for-Package-Publishing.md]]
 - `explorations/Understanding-the-JavaScript-Runtime-and-Package-Manager-Landscape.md` — Bun / Deno / Node / pnpm landscape and tradeoffs. → [[context-v/explorations/Understanding-the-JavaScript-Runtime-and-Package-Manager-Landscape.md]]
-- `explorations/New-Homebrew-Formulae-Worth-Knowing-About.md` — a running list of CLI tools worth adopting. → [[context-v/explorations/New-Homebrew-Formulae-Worth-Knowing-About.md]]
 
 ---
 
