@@ -5,7 +5,7 @@ title: "Continuous Integration for Astro Knots Sites"
 lede: "Every Astro Knots site has a deploy workflow and none has a test. That is defensible right up until a site imports package source, ships a broken link, or renders raw `[[wikilinks]]` to production — none of which a successful build notices."
 publish: true
 date_created: 2026-08-17
-date_modified: 2026-08-17
+date_modified: 2026-12-28
 date_authored_initial_draft: 2026-08-17
 date_authored_current_draft: 2026-08-17
 authors:
@@ -129,6 +129,7 @@ The `Deploy splash to GitHub Pages` workflow is replicated across roughly fourte
 
 ## See also
 
+- [[Maintain-a-Rigorous-Test-Suite]]: the newer spec on what every site must pass and when tests come first. Where the two differ, follow the spec.
 - `lossless-monorepo/context-v/blueprints/Continuous-Integration-with-GitHub-Actions.md` — the general pattern this specializes
 - [[Workspace-vs-JSR-for-LFM-Consumers]] — which consumption mode a given site should be in, and why only one site should be the sandbox
 - `lfm/.github/workflows/pages.yml` — a splash deploy that installs parent deps first, with the reasoning inline
