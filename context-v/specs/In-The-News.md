@@ -59,7 +59,7 @@ In Lasso's terms this is one cluster per firm, watched by its **Entity** watcher
 
 ## What the site makes from it
 
-Four outputs, from the cheapest to the most work:
+Four outputs, from the cheapest to the most work. The first version has only the first two:
 
 1. **News item.** A headline, outlet, date and link to someone else's article, or to an official post. No writing beyond an optional one-sentence note.
 2. **Company timeline.** The same items, on that company's page, in date order.
@@ -107,9 +107,14 @@ The first draft also had a closable sidebar beside the portfolio grid (`Articles
 5. **The right company.** An item whose company can't be confirmed goes to the reviewer, never to the page. Many startups share a name.
 6. **Quiet is fine.** A company with no news shows no section.
 
+## Decided
+
+- **2026-12-28: `humain-web` goes first.** It already has a page per portfolio company for the timeline to sit on.
+- **2026-12-28: The first version is news items and company timelines.** Short posts and the roundup come later.
+
 ## Phases
 
-1. **Show it.** The collection, the news page and the company timeline on one site, filled with a handful of items added by hand. This tests the pages before any automation.
+1. **Show it.** The collection, the news page and the company timeline on `humain-web`, filled with a handful of items added by hand. This tests the pages before any automation.
 2. **Connect it.** The site exports its watch list, Lasso's Entity watcher runs against it, and candidate items arrive for review.
 3. **Write from it.** Lasso drafts short posts for the items that matter most.
 4. **Repeat it.** The roundup, then a second site to prove the pattern carries over.
@@ -125,10 +130,8 @@ The first draft also had a closable sidebar beside the portfolio grid (`Articles
 
 ## Open questions
 
-- Which site goes first?
 - Who approves: someone at the firm, or us on their behalf?
 - Where does approval happen: a page, a pull request or a message? Lasso's spec has the same question open.
-- Are short posts wanted in the first version, or are news items and timelines enough to start?
 - How far back should the first run look?
 
 ## Related
