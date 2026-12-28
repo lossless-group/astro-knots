@@ -5,9 +5,10 @@ lede: >-
 date_authored_initial_draft: "2026-05-06"
 date_authored_current_draft: "2026-05-06"
 date_created: "2026-05-06"
-date_modified: "2026-05-06"
+date_modified: "2026-12-28"
 at_semantic_version: "0.0.0.1"
-status: Draft
+status: Superseded
+superseded_by: "[[Build-Animations-One-Way-So-They-Port]]"
 augmented_with:
   - Claude Code (Opus 4.7)
 category: Explorations
@@ -145,7 +146,9 @@ This is still an exploration, not a decision. The unknowns I'd want to clear bef
 
 ## Outcome
 
-(Pending. This exploration ends when we either a) write the blueprint and ship the `LottieEmbed` pattern + a chosen subscription, or b) discover during the first prototype that Lottie's mode-contract friction or the SaaS lock-in is bad enough to push us toward a Rive-first or SVG-first stance.)
+**Settled on 2026-12-28.** CSS comes first, then GSAP, then Lottie, and every animation is built to one shape so it can move between sites. The Lottie-first direction above was never adopted: no site used it, and we built our animations in code instead. The rules are in [[Build-Animations-One-Way-So-They-Port]].
+
+The original plan was: (This exploration ends when we either a) write the blueprint and ship the `LottieEmbed` pattern + a chosen subscription, or b) discover during the first prototype that Lottie's mode-contract friction or the SaaS lock-in is bad enough to push us toward a Rive-first or SVG-first stance.)
 
 ## Related
 

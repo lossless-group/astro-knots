@@ -1,5 +1,6 @@
 # Blueprints
 
+* [Build Animations One Way, So They Port](Build-Animations-One-Way-So-They-Port.md) - CSS first, then GSAP, then Lottie. Every animation has the same shape, so a good one can move to another site and take on its brand.
 * [Build a Fundraise Deck Workspace](Build-a-Fundraise-Deck-Workspace.md) - Step-by-step playbook for standing up a private, gated, two-surface fundraise deck workspace, as proven on `sites/calmstorm-decks`.
 * [Build a Promotion Surface for Investment Opportunities](Build-a-Promotion-Surface-for-Investment-Opportunities.md) - A hard-gated `/promote` hub per opportunity, surfacing deck and memo behind real auth, built for 3–5 minute variant iteration cycles.
 * [Build an Upgrade Ladder Cart from Superset Tiers](Build-an-Upgrade-Ladder-Cart-from-Superset-Tiers.md) - Make every tier a strict superset of the one below and the cart can show you the delta instead of swapping in a whole new cart.

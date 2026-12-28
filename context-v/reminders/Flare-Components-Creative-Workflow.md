@@ -2,7 +2,7 @@
 title: "Flare Components — Creative Workflow"
 lede: "Flare is our naming convention for design-oriented components — images, illustrations, and animations as code. This reminder covers naming, preferred tech, and the creative brief workflow."
 date_created: 2026-04-20
-date_modified: 2026-04-20
+date_modified: 2026-12-28
 status: Active
 category: Reminders
 tags: [Flare, Design-System, Creative-Brief, SVG, D3, GSAP, Lottie, Three-JS, Workflow]
@@ -26,6 +26,8 @@ src/components/flare/
 ```
 
 ## Preferred Technologies
+
+> For animations, follow [[Build-Animations-One-Way-So-They-Port]]: CSS first, then GSAP, then Lottie, with the same settings and structure every time.
 
 We have working experience with and prefer these formats for flare:
 
@@ -64,7 +66,7 @@ Not generic names like `Hero1.astro` or `Animation3.astro`.
 
 Flare components should accept props for customization — at minimum:
 - Background color (often `transparent` when overlaid)
-- Primary color (often tied to `var(--color-primary)` or similar CSS variables)
+- Primary color (defaulting to a theme token such as `var(--color-primary)`, never a hex value)
 - Height / dimensions
 - Any interaction toggles (parallax, autoplay, etc.)
 
