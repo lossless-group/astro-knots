@@ -99,7 +99,7 @@ Current contents (relative to `context-v/`):
 - `specs/Maintain-a-Dynamic-Multi-Product-Changelog.md` — changelog system spanning multiple products. → [[context-v/specs/Maintain-a-Dynamic-Multi-Product-Changelog.md]]
 - `specs/Maintain-a-Rigorous-Test-Suite.md` — testing posture and coverage targets. → [[context-v/specs/Maintain-a-Rigorous-Test-Suite.md]]
 - `specs/Portfolio-Wide-Job-Aggregator.md` — aggregator that surfaces jobs across the portfolio. → [[context-v/specs/Portfolio-Wide-Job-Aggregator.md]]
-- `specs/In-The-News.md` — press / mentions feed surface. → [[context-v/specs/In-The-News.md]]
+- `specs/In-The-News.md`: automated content about the portfolio companies a site features, fed by Lasso. → [[context-v/specs/In-The-News.md]]
 
 ---
 
