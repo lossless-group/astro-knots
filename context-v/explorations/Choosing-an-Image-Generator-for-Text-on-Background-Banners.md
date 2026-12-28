@@ -5,9 +5,11 @@ lede: >-
 date_authored_initial_draft: "2026-04-25"
 date_authored_current_draft: "2026-04-26"
 date_created: "2026-04-25"
-date_modified: "2026-04-26"
+date_modified: 2026-12-28
 at_semantic_version: "0.0.0.3"
-status: Draft
+status: Shipped
+post_ship_note: "Ideogram was chosen and wired into the banner script in fullstack-vc. The tool comparison is a snapshot from April 2026."
+date_first_published: 2026-04-26
 augmented_with:
   - Claude Code (Opus 4.7)
 category: Explorations

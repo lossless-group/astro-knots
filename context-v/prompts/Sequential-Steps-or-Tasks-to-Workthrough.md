@@ -4,15 +4,15 @@ lede: "You can prompt your AI Assistant via chat, but it's hard to manage a comp
 date_authored_initial_draft: 2026-04-25
 date_authored_current_draft: 2026-04-25
 date_authored_final_draft:
-date_first_published:
-date_last_updated:
+date_first_published: 2026-04-26
+date_last_updated: 2026-12-28
 at_semantic_version: 0.1.0.0
 augmented_with:
   - Claude Code (Claude Opus 4.6)
 category: Recurring-Prompts
 date_created: 2026-04-25
-date_modified: 2026-04-25
-status: Draft
+date_modified: 2026-12-28
+status: Shipped
 tags: [Astro-Knots, Sequential-Steps, Workflow-Management, Prompt-Engineering, Context-Vigilance]
 authors:
   - Michael Staton

@@ -4,9 +4,11 @@ lede: A practical walkthrough of what GitHub Actions are, how they work, and how
 date_authored_initial_draft: "2026-04-23"
 date_authored_current_draft: "2026-04-23"
 date_created: "2026-04-23"
-date_modified: "2026-04-23"
+date_modified: 2026-12-28
 at_semantic_version: "0.0.0.1"
-status: Draft
+status: Shipped
+post_ship_note: "The first workflow published from this repo. LFM now publishes to JSR and npm from its own repo."
+date_first_published: 2026-04-23
 augmented_with:
   - Claude Code (Opus 4.6)
 category: Explorations

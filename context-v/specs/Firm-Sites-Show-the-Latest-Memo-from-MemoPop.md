@@ -2,7 +2,7 @@
 title: "Firm Sites Show the Latest Memo from MemoPop"
 lede: "A VC firm's partners edit a memo by chatting with Claude, compile it, refresh the memo's page in the firm's investor area, and see their change. The page reads the latest compiled memo from MemoPop's server at request time instead of a copy pulled into the site repo."
 date_created: 2026-11-20
-date_modified: 2026-11-21
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
@@ -14,7 +14,8 @@ tags:
   - Investment-Memos
   - Memopop
   - Content-Pipeline
-status: Draft
+status: Shipped
+date_first_published: 2026-11-22
 site_uuid: eeed21eb-63f8-4459-86d1-a9ba492c5aab
 hex_code: uscir1
 ---

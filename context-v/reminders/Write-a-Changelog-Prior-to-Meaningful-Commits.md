@@ -2,7 +2,7 @@
 title: "Write a Changelog Prior to Meaningful Commits"
 lede: "A quick reference for writing a changelog prior to meaningful commits."
 date_created: 2026-04-26
-date_modified: 2026-04-28
+date_modified: 2026-12-28
 public: true
 category: Reminders
 tags: [Tech-Stack, Astro, Svelte, Tailwind, Preferences]
@@ -14,6 +14,9 @@ date_authored_initial_draft: 2026-04-28
 date_authored_current_draft: 2026-04-28
 publish: true
 type: Reminders
+status: Superseded
+status_note: "Replaced by the changelog-conventions and git-conventions skills."
+superseded_by: "[[changelog-conventions]]"
 ---
 
 # Our Commit and Ship Workflow

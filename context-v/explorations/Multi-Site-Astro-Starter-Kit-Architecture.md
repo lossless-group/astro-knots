@@ -3,9 +3,11 @@ title: "Multi-Site Astro Starter Kit Architecture"
 description: "Exploration of building a comprehensive Astro starter kit optimized for rapid deployment of multiple marketing sites with environment-driven customization"
 tags: [Astro, Component-Based-Architecture, Tailwind, Svelte, Theming]
 
-status: "Implementation"
+status: Superseded
+status_note: "Sites are standalone and copy patterns. None depends on a shared starter kit."
+superseded_by: "[[New-Site-Quickstart-Guide]]"
 date_created: 2025-10-01
-date_modified: 2025-10-17
+date_modified: 2026-12-28
 site_uuid: 911f92b4-02f3-44a5-a7f3-6fecb5afd616
 hex_code: l8t4re
 publish: true

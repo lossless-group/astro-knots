@@ -3,7 +3,7 @@ title: "Using Test Coverage to Constrain AI Code Assistants"
 authors:
   - Michael Staton
 date_created: 2025-08-12
-date_modified: 2025-08-21
+date_modified: 2026-12-28
 tags: [Explorations, Fine-Tuners]
 publish: true
 slug: using-test-coverage-to-constrain-ai-code-assistants
@@ -15,6 +15,9 @@ square_image: "https://ik.imagekit.io/xvpgfijuw/uploads/lossless/july/Using-Test
 site_uuid: e9a97882-f620-4f4c-b2b7-27236cbb6266
 hex_code: dqf8c6
 type: Explorations
+status: Shipped
+post_ship_note: "The mode-switcher tests are in hypernova-site."
+date_first_published: 2025-10-06
 ---
 ## Context
 

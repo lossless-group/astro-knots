@@ -1,6 +1,6 @@
 ---
 date_created: 2026-04-28
-date_modified: 2026-04-28
+date_modified: 2026-12-28
 date_authored_initial_draft: 2025-04-28
 date_authored_current_draft: 2026-04-28
 date_authored_final_draft:
@@ -12,7 +12,9 @@ slug: maintain-an-interactive-polling-system-v2
 lede: >-
   Embeddable theme-aware polls on Astro SSG: the Session/Poll model, Astro DB on Turso, DB→markdown archive, Svelte + GSAP UI contracts.
 at_semantic_version: 0.0.0.2
-status: Draft
+status: Reference
+supersedes: "[[Maintain-an-Interactive-Polling-System]]"
+status_note: "v0.0.1 is built in fullstack-vc. The v0.0.2+ scope is still deferred."
 category: Blueprints
 authors:
   - Michael Staton

@@ -5,7 +5,7 @@ title: Resolving Mode Switching Across Multiple Components
 date_created: 2026-04-21
 date_authored_initial_draft: 2026-04-21
 date_authored_current_draft: 2026-08-15
-date_modified: 2026-08-18
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 at_semantic_version: 0.0.1.0
@@ -15,6 +15,7 @@ lede: "Astro scopes your `[data-mode]` selector to the component, but the attrib
 summary: "Post-mortem on why three-mode (light/dark/vibrant) styling silently failed in Dark Matter's hero components, and the one-wrapper fix. Read before writing any mode-aware CSS inside an Astro `<style>` block anywhere in astro-knots — the scoping trap is universal, not Dark Matter-specific. Also records two secondary lessons: refactor forward from working vibrant code rather than abstracting away from it, and WebGL components need a CSS-variable read plus a MutationObserver instead of CSS."
 publish: true
 type: Issues
+status: Resolved
 ---
 
 # Resolving Mode Switching Across Multiple Components

@@ -1,6 +1,6 @@
 ---
 date_created: 2026-04-28
-date_modified: 2026-04-28
+date_modified: 2026-12-28
 date_authored_initial_draft: 2025-04-28
 date_authored_current_draft: 2025-04-28
 date_authored_final_draft:
@@ -12,7 +12,8 @@ slug: maintain-an-interactive-polling-system
 lede: >-
   Embeddable theme-aware polls on Astro SSG: data model, flat-file→database storage progression, vote integrity, Svelte + GSAP contracts.
 at_semantic_version: 0.0.0.1
-status: Draft
+status: Superseded
+superseded_by: "[[Maintain-an-Interactive-Polling-System--v2]]"
 category: Blueprints
 authors:
   - Michael Staton

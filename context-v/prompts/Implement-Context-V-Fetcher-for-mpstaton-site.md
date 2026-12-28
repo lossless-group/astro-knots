@@ -4,10 +4,11 @@ lede: "Step-by-step implementation guide for adding a build-time GitHub content 
 date_authored_initial_draft: 2026-03-25
 date_authored_current_draft: 2026-03-25
 date_authored_final_draft:
-date_first_published:
-date_last_updated: 2026-03-25
+date_first_published: 2026-03-26
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.0.1
-status: Draft
+status: Shipped
+post_ship_note: "Step 12, adding more repos, was not done here. It stays with the Context-V-GitHub-Fetcher spec."
 augmented_with:
   - Claude Code (Opus 4.6)
 category: Prompt
@@ -16,7 +17,7 @@ authors:
   - Michael Staton
   - AI Labs Team
 date_created: 2026-03-25
-date_modified: 2026-03-25
+date_modified: 2026-12-28
 site_uuid: 8b073729-9d08-4268-82db-c9e013c6da31
 hex_code: 0rud0l
 publish: true

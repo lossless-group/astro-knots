@@ -6,15 +6,17 @@ date_authored_initial_draft: 2025-10-14
 date_authored_current_draft: 2025-10-14
 date_authored_final_draft: 2025-10-14
 date_first_published: null
-date_last_updated: 2025-10-14
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.1.1
 publish: false
-status: Draft
+status: Superseded
+status_note: "The replacing spec lives in the lossless-changelog site."
+superseded_by: "[[Aggregate-Changelog-Streams-Across-the-Lossless-Tree-via-the-GitHub-API]]"
 augmented_with:
   - "Claude Sonnet 4 on Claude Code"
 category: Marketing-Site
 date_created: 2025-10-14
-date_modified: 2025-10-14
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 image_prompt: "A busy intersection has convertibles coming from all sides, many in the wrong lanes. Each convertible has their backseat filled with software code, stacked on top of each other, often flying off the back of the car. There is a traffic policeman in the middle of the insersection, trying to direct traffic to assure there is not a wreck."

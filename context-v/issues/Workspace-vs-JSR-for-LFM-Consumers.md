@@ -5,7 +5,7 @@ title: Workspace vs JSR for LFM Consumers
 date_created: 2026-05-06
 date_authored_initial_draft: 2026-05-06
 date_authored_current_draft: 2026-08-15
-date_modified: 2026-08-18
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 at_semantic_version: 0.0.1.0
@@ -15,6 +15,7 @@ lede: "Four sites got flipped to `workspace:*` during the LFM extraction. Only o
 summary: "Uncommitted-mistake record from the LFM repo extraction, written so the deliberate revert can be done later without re-deriving the analysis. Establishes the rule: exactly one site is the LFM dev sandbox on `workspace:*` (mpstaton-site, which already had `lfm-mode.mjs` tooling for exactly this), and every deployable site stays pinned to JSR. Contains the per-site revert values and the verification commands. Read before wiring any future sibling package into the workspace."
 publish: true
 type: Issues
+status: Resolved
 ---
 
 # Workspace vs JSR for LFM Consumers
@@ -115,3 +116,7 @@ readlink sites/fullstack-vc/node_modules/@lossless-group/lfm    # → real packa
 ## Origin
 
 Issue introduced 2026-05-05 during the LFM repo extraction work. Caught the same session, before commit, by the user spotting the over-reach in the pnpm-workspace + per-site `package.json` diffs. Documented here so the deliberate revert can be done at a calmer moment without re-deriving the analysis.
+
+## Resolution
+
+The over-switched sites are pinned to JSR again. `mpstaton-site` is pinned to JSR too, and its `lfm:local` script switches to the local package for development.

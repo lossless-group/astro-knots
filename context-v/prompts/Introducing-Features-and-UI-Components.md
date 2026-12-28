@@ -4,15 +4,16 @@ lede: "Prompt for introducing features and UI components to the Hypernova site, 
 date_authored_initial_draft: 2025-11-16
 date_authored_current_draft: 2025-11-16
 date_authored_final_draft:
-date_first_published:
-date_last_updated:
+date_first_published: 2025-10-06
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.1.0
 augmented_with:
   - Claude Code (Claude Sonnet 4.5)
 category: Prompts
 date_created: 2025-11-15
-date_modified: 2025-11-16
-status: Draft
+date_modified: 2026-12-28
+status: Shipped
+post_ship_note: "Its one concrete task, the team page, is built in hypernova-site."
 tags: [Features, UI-Components, Team-Page, Responsive-Design]
 authors:
   - Michael Staton

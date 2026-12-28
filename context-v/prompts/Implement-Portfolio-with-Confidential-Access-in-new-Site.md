@@ -2,8 +2,10 @@
 title: "Implement Portfolio with Confidential Access in New Site"
 lede: "Step-by-step implementation plan for adding portfolio features with confidential access control to the dark-matter site, based on proven patterns from hypernova-site."
 date_created: 2025-12-13
-date_modified: 2025-12-15
-status: Draft
+date_modified: 2026-12-28
+status: Shipped
+post_ship_note: "Built in dark-matter. The logout endpoint in the polish checklist was not built."
+date_first_published: 2025-12-13
 category: Prompts
 tags: [Portfolio, Confidential-Access, Dark-Matter, Implementation-Plan]
 authors:

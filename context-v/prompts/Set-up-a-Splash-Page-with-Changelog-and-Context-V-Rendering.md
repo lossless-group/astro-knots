@@ -5,14 +5,16 @@ date_authored_initial_draft: 2026-05-03
 date_authored_current_draft: 2026-05-03
 date_authored_final_draft:
 date_first_published:
-date_last_updated:
+date_last_updated: 2026-12-28
 at_semantic_version: 0.1.0.0
 augmented_with:
   - Claude Code (Claude Opus 4.7)
 category: Prompts
 date_created: 2026-05-03
-date_modified: 2026-05-03
-status: Draft
+date_modified: 2026-12-28
+status: Superseded
+status_note: "Replaced by the maintain-splash-pages skill."
+superseded_by: "[[maintain-splash-pages]]"
 tags: [LFM, JSR, GitHub-Pages, Splash-Page, Changelog, Standalone-Site, Onboarding]
 authors:
   - Michael Staton

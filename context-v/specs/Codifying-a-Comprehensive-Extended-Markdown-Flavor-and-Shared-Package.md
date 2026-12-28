@@ -6,9 +6,10 @@ date_authored_initial_draft: 2025-01-25
 date_authored_current_draft: 2026-05-03
 date_authored_final_draft:
 date_first_published:
-date_last_updated: 2026-05-03
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.1.1
 status: Draft
+supersedes: "[[Maintain-Extended-Markdown-Render-Pipeline]]"
 augmented_with:
   - Claude Code (Opus 4.6)
 category: Specification
@@ -18,7 +19,7 @@ authors:
   - AI Labs Team
 image_prompt: A layered blueprint showing standard markdown at the base, GFM and Obsidian features in the middle, and custom directive-based extensions at the top — all flowing through a unified rendering pipeline into polished web pages and PDFs.
 date_created: 2026-03-25
-date_modified: 2026-05-03
+date_modified: 2026-12-28
 site_uuid: 0462fb00-0b30-44e2-8b30-1cccbca780ab
 hex_code: 1ftvxi
 publish: true

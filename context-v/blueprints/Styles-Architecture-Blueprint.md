@@ -2,8 +2,9 @@
 title: "Styles Architecture Blueprint"
 lede: "Architecture blueprint for Dark Matter's CSS and Tailwind v4 theming system, defining named brand colors, derived scales, semantic tokens, and three display modes."
 date_created: 2025-11-15
-date_modified: 2025-12-15
-status: Draft
+date_modified: 2026-12-28
+status: Reference
+status_note: "Built in dark-matter. The general rules now live in Maintain-Themes-Mode-Across-CSS-Tailwind and the theme-system skill."
 category: Blueprints
 tags: [CSS, Tailwind, Theming, Dark-Matter, Design-Tokens]
 authors:

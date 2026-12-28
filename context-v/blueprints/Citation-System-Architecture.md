@@ -2,8 +2,9 @@
 title: "Citation System Architecture"
 lede: "A citation and reference management system for Astro sites using hex codes as stable identifiers that convert to sequential integers at render time."
 date_created: 2025-11-15
-date_modified: 2025-12-15
-status: Draft
+date_modified: 2026-12-28
+status: Reference
+status_note: "Built. The current code is the citations plugin in LFM and Sources.astro in packages/lfm-astro."
 category: Blueprints
 tags: [Citations, Markdown, Content-Rendering, Hex-Codes]
 authors:

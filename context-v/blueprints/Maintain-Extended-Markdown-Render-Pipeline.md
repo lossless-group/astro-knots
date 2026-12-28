@@ -1,12 +1,14 @@
 ---
 date_created: 2025-12-10
-date_modified: 2025-12-15
+date_modified: 2026-12-28
 publish: false
 title: "Maintain an Extended Markdown Render Pipeline for Astro-Knots"
 lede: "A simplified, Astro-Knots-specific blueprint for rendering extended markdown across sites, starting with Hypernova and Dark-Matter as first adopters."
 slug: maintain-extended-markdown-render-pipeline
 at_semantic_version: 0.0.0.1
-status: Draft
+status: Superseded
+status_note: "Replaced by the LFM package and packages/lfm-astro."
+superseded_by: "[[Codifying-a-Comprehensive-Extended-Markdown-Flavor-and-Shared-Package]]"
 category: Blueprints
 authors:
   - Michael Staton

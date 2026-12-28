@@ -5,15 +5,17 @@ date_authored_initial_draft: 2025-04-15
 date_authored_current_draft: 2025-04-15
 date_authored_final_draft: null
 date_first_published: null
-date_last_updated: null
+date_last_updated: 2026-12-28
 at_semantic_version: 0.0.0.1
 publish: true
-status: Draft
+status: Superseded
+status_note: "Written for the old site. The same idea was built as ToolExplorer in lossless-toolkit-site and ToolFilter in fullstack-vc."
+superseded_by: "lossless-toolkit-site/src/components/ToolExplorer.svelte"
 augmented_with:
   - Windsurf Cascade on Claude 3.5 Sonnet
 category: Technical-Specifications
 date_created: 2025-04-16
-date_modified: 2026-11-02
+date_modified: 2026-12-28
 site_uuid: 1e30bfb4-8613-4ebc-ad72-90fe2f462314
 tags: [Svelte, Component-Architecture, State-Management, UI-Design, TypeScript]
 authors:

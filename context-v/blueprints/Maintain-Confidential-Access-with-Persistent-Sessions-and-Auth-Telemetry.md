@@ -3,13 +3,14 @@ title: "Maintain Confidential Access with Persistent Sessions and Auth Telemetry
 lede: >-
   Signed pre-authed links for named stakeholders, passcodes for everyone else, and telemetry so every silent auth failure leaves a row.
 date_created: 2026-05-11
-date_modified: 2026-05-12
+date_modified: 2026-12-28
 authors:
   - Michael Staton
 augmented_with:
   - Claude Code on Claude Opus 4.7 (1M context)
 semantic_version: 0.0.0.2
 status: Reference
+supersedes: "[[Rethinking-Confidential-Access-with-Persistent-Sessions-and-Auth-Telemetry]]"
 tags:
   - Blueprint
   - Confidential-Access
